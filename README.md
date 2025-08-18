@@ -1,6 +1,8 @@
 # Vote Decision App
 
 A simple project built with **HTML, CSS, and JavaScript** where users can enter their age to check if they are eligible to vote. 
+
+# Screenshot
 ![alt image](https://github.com/MyCode-maker/Vote_Decision/blob/4d527d1f038d741341cc776fca19ec66bc65cd7d/votedecision.JPG)
 
 ## Features  
